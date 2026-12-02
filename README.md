@@ -6,6 +6,7 @@
 | ------- |
 | [0009-palindrome-number](https://github.com/mahesh9302952925/Java-dsa-0-to-Advance/tree/master/0009-palindrome-number) |
 | [0069-sqrtx](https://github.com/mahesh9302952925/Java-dsa-0-to-Advance/tree/master/0069-sqrtx) |
+| [0189-rotate-array](https://github.com/mahesh9302952925/Java-dsa-0-to-Advance/tree/master/0189-rotate-array) |
 | [0231-power-of-two](https://github.com/mahesh9302952925/Java-dsa-0-to-Advance/tree/master/0231-power-of-two) |
 | [0258-add-digits](https://github.com/mahesh9302952925/Java-dsa-0-to-Advance/tree/master/0258-add-digits) |
 | [0268-missing-number](https://github.com/mahesh9302952925/Java-dsa-0-to-Advance/tree/master/0268-missing-number) |
@@ -33,6 +34,7 @@
 | [0035-search-insert-position](https://github.com/mahesh9302952925/Java-dsa-0-to-Advance/tree/master/0035-search-insert-position) |
 | [0088-merge-sorted-array](https://github.com/mahesh9302952925/Java-dsa-0-to-Advance/tree/master/0088-merge-sorted-array) |
 | [0136-single-number](https://github.com/mahesh9302952925/Java-dsa-0-to-Advance/tree/master/0136-single-number) |
+| [0189-rotate-array](https://github.com/mahesh9302952925/Java-dsa-0-to-Advance/tree/master/0189-rotate-array) |
 | [0217-contains-duplicate](https://github.com/mahesh9302952925/Java-dsa-0-to-Advance/tree/master/0217-contains-duplicate) |
 | [0219-contains-duplicate-ii](https://github.com/mahesh9302952925/Java-dsa-0-to-Advance/tree/master/0219-contains-duplicate-ii) |
 | [0229-majority-element-ii](https://github.com/mahesh9302952925/Java-dsa-0-to-Advance/tree/master/0229-majority-element-ii) |
@@ -122,6 +124,7 @@
 | [0027-remove-element](https://github.com/mahesh9302952925/Java-dsa-0-to-Advance/tree/master/0027-remove-element) |
 | [0088-merge-sorted-array](https://github.com/mahesh9302952925/Java-dsa-0-to-Advance/tree/master/0088-merge-sorted-array) |
 | [0141-linked-list-cycle](https://github.com/mahesh9302952925/Java-dsa-0-to-Advance/tree/master/0141-linked-list-cycle) |
+| [0189-rotate-array](https://github.com/mahesh9302952925/Java-dsa-0-to-Advance/tree/master/0189-rotate-array) |
 | [0283-move-zeroes](https://github.com/mahesh9302952925/Java-dsa-0-to-Advance/tree/master/0283-move-zeroes) |
 | [0344-reverse-string](https://github.com/mahesh9302952925/Java-dsa-0-to-Advance/tree/master/0344-reverse-string) |
 | [0349-intersection-of-two-arrays](https://github.com/mahesh9302952925/Java-dsa-0-to-Advance/tree/master/0349-intersection-of-two-arrays) |
