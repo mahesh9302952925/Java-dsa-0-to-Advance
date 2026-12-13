@@ -59,6 +59,7 @@
 | [1299-replace-elements-with-greatest-element-on-right-side](https://github.com/mahesh9302952925/Java-dsa-0-to-Advance/tree/master/1299-replace-elements-with-greatest-element-on-right-side) |
 | [1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold](https://github.com/mahesh9302952925/Java-dsa-0-to-Advance/tree/master/1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold) |
 | [1346-check-if-n-and-its-double-exist](https://github.com/mahesh9302952925/Java-dsa-0-to-Advance/tree/master/1346-check-if-n-and-its-double-exist) |
+| [1413-minimum-value-to-get-positive-step-by-step-sum](https://github.com/mahesh9302952925/Java-dsa-0-to-Advance/tree/master/1413-minimum-value-to-get-positive-step-by-step-sum) |
 | [1431-kids-with-the-greatest-number-of-candies](https://github.com/mahesh9302952925/Java-dsa-0-to-Advance/tree/master/1431-kids-with-the-greatest-number-of-candies) |
 | [1470-shuffle-the-array](https://github.com/mahesh9302952925/Java-dsa-0-to-Advance/tree/master/1470-shuffle-the-array) |
 | [1480-running-sum-of-1d-array](https://github.com/mahesh9302952925/Java-dsa-0-to-Advance/tree/master/1480-running-sum-of-1d-array) |
@@ -217,6 +218,7 @@
 | ------- |
 | [0238-product-of-array-except-self](https://github.com/mahesh9302952925/Java-dsa-0-to-Advance/tree/master/0238-product-of-array-except-self) |
 | [0724-find-pivot-index](https://github.com/mahesh9302952925/Java-dsa-0-to-Advance/tree/master/0724-find-pivot-index) |
+| [1413-minimum-value-to-get-positive-step-by-step-sum](https://github.com/mahesh9302952925/Java-dsa-0-to-Advance/tree/master/1413-minimum-value-to-get-positive-step-by-step-sum) |
 | [1480-running-sum-of-1d-array](https://github.com/mahesh9302952925/Java-dsa-0-to-Advance/tree/master/1480-running-sum-of-1d-array) |
 | [1588-sum-of-all-odd-length-subarrays](https://github.com/mahesh9302952925/Java-dsa-0-to-Advance/tree/master/1588-sum-of-all-odd-length-subarrays) |
 | [1991-find-the-middle-index-in-array](https://github.com/mahesh9302952925/Java-dsa-0-to-Advance/tree/master/1991-find-the-middle-index-in-array) |
