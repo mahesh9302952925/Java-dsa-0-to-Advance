@@ -70,6 +70,7 @@
 | [1920-build-array-from-permutation](https://github.com/mahesh9302952925/Java-dsa-0-to-Advance/tree/master/1920-build-array-from-permutation) |
 | [1929-concatenation-of-array](https://github.com/mahesh9302952925/Java-dsa-0-to-Advance/tree/master/1929-concatenation-of-array) |
 | [1991-find-the-middle-index-in-array](https://github.com/mahesh9302952925/Java-dsa-0-to-Advance/tree/master/1991-find-the-middle-index-in-array) |
+| [2090-k-radius-subarray-averages](https://github.com/mahesh9302952925/Java-dsa-0-to-Advance/tree/master/2090-k-radius-subarray-averages) |
 | [2574-left-and-right-sum-differences](https://github.com/mahesh9302952925/Java-dsa-0-to-Advance/tree/master/2574-left-and-right-sum-differences) |
 ## Hash Table
 |  |
@@ -121,6 +122,7 @@
 | ------- |
 | [0219-contains-duplicate-ii](https://github.com/mahesh9302952925/Java-dsa-0-to-Advance/tree/master/0219-contains-duplicate-ii) |
 | [1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold](https://github.com/mahesh9302952925/Java-dsa-0-to-Advance/tree/master/1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold) |
+| [2090-k-radius-subarray-averages](https://github.com/mahesh9302952925/Java-dsa-0-to-Advance/tree/master/2090-k-radius-subarray-averages) |
 ## Two Pointers
 |  |
 | ------- |
