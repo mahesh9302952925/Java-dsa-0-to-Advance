@@ -21,6 +21,7 @@
 | [1588-sum-of-all-odd-length-subarrays](https://github.com/mahesh9302952925/Java-dsa-0-to-Advance/tree/master/1588-sum-of-all-odd-length-subarrays) |
 | [1952-three-divisors](https://github.com/mahesh9302952925/Java-dsa-0-to-Advance/tree/master/1952-three-divisors) |
 | [2235-add-two-integers](https://github.com/mahesh9302952925/Java-dsa-0-to-Advance/tree/master/2235-add-two-integers) |
+| [3894-traffic-signal-color](https://github.com/mahesh9302952925/Java-dsa-0-to-Advance/tree/master/3894-traffic-signal-color) |
 ## Database
 |  |
 | ------- |
@@ -154,6 +155,7 @@
 | [0867-transpose-matrix](https://github.com/mahesh9302952925/Java-dsa-0-to-Advance/tree/master/0867-transpose-matrix) |
 | [1920-build-array-from-permutation](https://github.com/mahesh9302952925/Java-dsa-0-to-Advance/tree/master/1920-build-array-from-permutation) |
 | [1929-concatenation-of-array](https://github.com/mahesh9302952925/Java-dsa-0-to-Advance/tree/master/1929-concatenation-of-array) |
+| [3894-traffic-signal-color](https://github.com/mahesh9302952925/Java-dsa-0-to-Advance/tree/master/3894-traffic-signal-color) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -295,6 +297,7 @@
 | [0014-longest-common-prefix](https://github.com/mahesh9302952925/Java-dsa-0-to-Advance/tree/master/0014-longest-common-prefix) |
 | [0058-length-of-last-word](https://github.com/mahesh9302952925/Java-dsa-0-to-Advance/tree/master/0058-length-of-last-word) |
 | [0344-reverse-string](https://github.com/mahesh9302952925/Java-dsa-0-to-Advance/tree/master/0344-reverse-string) |
+| [3894-traffic-signal-color](https://github.com/mahesh9302952925/Java-dsa-0-to-Advance/tree/master/3894-traffic-signal-color) |
 ## Trie
 |  |
 | ------- |
