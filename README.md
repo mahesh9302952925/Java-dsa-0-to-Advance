@@ -77,6 +77,7 @@
 | ------- |
 | [0001-two-sum](https://github.com/mahesh9302952925/Java-dsa-0-to-Advance/tree/master/0001-two-sum) |
 | [0141-linked-list-cycle](https://github.com/mahesh9302952925/Java-dsa-0-to-Advance/tree/master/0141-linked-list-cycle) |
+| [0160-intersection-of-two-linked-lists](https://github.com/mahesh9302952925/Java-dsa-0-to-Advance/tree/master/0160-intersection-of-two-linked-lists) |
 | [0217-contains-duplicate](https://github.com/mahesh9302952925/Java-dsa-0-to-Advance/tree/master/0217-contains-duplicate) |
 | [0219-contains-duplicate-ii](https://github.com/mahesh9302952925/Java-dsa-0-to-Advance/tree/master/0219-contains-duplicate-ii) |
 | [0229-majority-element-ii](https://github.com/mahesh9302952925/Java-dsa-0-to-Advance/tree/master/0229-majority-element-ii) |
@@ -135,6 +136,7 @@
 | [0082-remove-duplicates-from-sorted-list-ii](https://github.com/mahesh9302952925/Java-dsa-0-to-Advance/tree/master/0082-remove-duplicates-from-sorted-list-ii) |
 | [0088-merge-sorted-array](https://github.com/mahesh9302952925/Java-dsa-0-to-Advance/tree/master/0088-merge-sorted-array) |
 | [0141-linked-list-cycle](https://github.com/mahesh9302952925/Java-dsa-0-to-Advance/tree/master/0141-linked-list-cycle) |
+| [0160-intersection-of-two-linked-lists](https://github.com/mahesh9302952925/Java-dsa-0-to-Advance/tree/master/0160-intersection-of-two-linked-lists) |
 | [0189-rotate-array](https://github.com/mahesh9302952925/Java-dsa-0-to-Advance/tree/master/0189-rotate-array) |
 | [0283-move-zeroes](https://github.com/mahesh9302952925/Java-dsa-0-to-Advance/tree/master/0283-move-zeroes) |
 | [0344-reverse-string](https://github.com/mahesh9302952925/Java-dsa-0-to-Advance/tree/master/0344-reverse-string) |
@@ -213,6 +215,7 @@
 | [0083-remove-duplicates-from-sorted-list](https://github.com/mahesh9302952925/Java-dsa-0-to-Advance/tree/master/0083-remove-duplicates-from-sorted-list) |
 | [0141-linked-list-cycle](https://github.com/mahesh9302952925/Java-dsa-0-to-Advance/tree/master/0141-linked-list-cycle) |
 | [0147-insertion-sort-list](https://github.com/mahesh9302952925/Java-dsa-0-to-Advance/tree/master/0147-insertion-sort-list) |
+| [0160-intersection-of-two-linked-lists](https://github.com/mahesh9302952925/Java-dsa-0-to-Advance/tree/master/0160-intersection-of-two-linked-lists) |
 | [0203-remove-linked-list-elements](https://github.com/mahesh9302952925/Java-dsa-0-to-Advance/tree/master/0203-remove-linked-list-elements) |
 | [0206-reverse-linked-list](https://github.com/mahesh9302952925/Java-dsa-0-to-Advance/tree/master/0206-reverse-linked-list) |
 | [0237-delete-node-in-a-linked-list](https://github.com/mahesh9302952925/Java-dsa-0-to-Advance/tree/master/0237-delete-node-in-a-linked-list) |
