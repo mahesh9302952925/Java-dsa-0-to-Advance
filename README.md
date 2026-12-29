@@ -140,6 +140,7 @@
 | [0141-linked-list-cycle](https://github.com/mahesh9302952925/Java-dsa-0-to-Advance/tree/master/0141-linked-list-cycle) |
 | [0160-intersection-of-two-linked-lists](https://github.com/mahesh9302952925/Java-dsa-0-to-Advance/tree/master/0160-intersection-of-two-linked-lists) |
 | [0189-rotate-array](https://github.com/mahesh9302952925/Java-dsa-0-to-Advance/tree/master/0189-rotate-array) |
+| [0234-palindrome-linked-list](https://github.com/mahesh9302952925/Java-dsa-0-to-Advance/tree/master/0234-palindrome-linked-list) |
 | [0283-move-zeroes](https://github.com/mahesh9302952925/Java-dsa-0-to-Advance/tree/master/0283-move-zeroes) |
 | [0344-reverse-string](https://github.com/mahesh9302952925/Java-dsa-0-to-Advance/tree/master/0344-reverse-string) |
 | [0349-intersection-of-two-arrays](https://github.com/mahesh9302952925/Java-dsa-0-to-Advance/tree/master/0349-intersection-of-two-arrays) |
@@ -187,6 +188,7 @@
 | [0203-remove-linked-list-elements](https://github.com/mahesh9302952925/Java-dsa-0-to-Advance/tree/master/0203-remove-linked-list-elements) |
 | [0206-reverse-linked-list](https://github.com/mahesh9302952925/Java-dsa-0-to-Advance/tree/master/0206-reverse-linked-list) |
 | [0231-power-of-two](https://github.com/mahesh9302952925/Java-dsa-0-to-Advance/tree/master/0231-power-of-two) |
+| [0234-palindrome-linked-list](https://github.com/mahesh9302952925/Java-dsa-0-to-Advance/tree/master/0234-palindrome-linked-list) |
 | [0326-power-of-three](https://github.com/mahesh9302952925/Java-dsa-0-to-Advance/tree/master/0326-power-of-three) |
 | [0342-power-of-four](https://github.com/mahesh9302952925/Java-dsa-0-to-Advance/tree/master/0342-power-of-four) |
 ## Number Theory
@@ -224,6 +226,7 @@
 | [0160-intersection-of-two-linked-lists](https://github.com/mahesh9302952925/Java-dsa-0-to-Advance/tree/master/0160-intersection-of-two-linked-lists) |
 | [0203-remove-linked-list-elements](https://github.com/mahesh9302952925/Java-dsa-0-to-Advance/tree/master/0203-remove-linked-list-elements) |
 | [0206-reverse-linked-list](https://github.com/mahesh9302952925/Java-dsa-0-to-Advance/tree/master/0206-reverse-linked-list) |
+| [0234-palindrome-linked-list](https://github.com/mahesh9302952925/Java-dsa-0-to-Advance/tree/master/0234-palindrome-linked-list) |
 | [0237-delete-node-in-a-linked-list](https://github.com/mahesh9302952925/Java-dsa-0-to-Advance/tree/master/0237-delete-node-in-a-linked-list) |
 | [0707-design-linked-list](https://github.com/mahesh9302952925/Java-dsa-0-to-Advance/tree/master/0707-design-linked-list) |
 | [0876-middle-of-the-linked-list](https://github.com/mahesh9302952925/Java-dsa-0-to-Advance/tree/master/0876-middle-of-the-linked-list) |
@@ -310,5 +313,6 @@
 ## Stack
 |  |
 | ------- |
+| [0234-palindrome-linked-list](https://github.com/mahesh9302952925/Java-dsa-0-to-Advance/tree/master/0234-palindrome-linked-list) |
 | [2130-maximum-twin-sum-of-a-linked-list](https://github.com/mahesh9302952925/Java-dsa-0-to-Advance/tree/master/2130-maximum-twin-sum-of-a-linked-list) |
 <!---LeetCode Topics End-->
