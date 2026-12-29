@@ -74,6 +74,7 @@
 | [1991-find-the-middle-index-in-array](https://github.com/mahesh9302952925/Java-dsa-0-to-Advance/tree/master/1991-find-the-middle-index-in-array) |
 | [2090-k-radius-subarray-averages](https://github.com/mahesh9302952925/Java-dsa-0-to-Advance/tree/master/2090-k-radius-subarray-averages) |
 | [2574-left-and-right-sum-differences](https://github.com/mahesh9302952925/Java-dsa-0-to-Advance/tree/master/2574-left-and-right-sum-differences) |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/mahesh9302952925/Java-dsa-0-to-Advance/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Hash Table
 |  |
 | ------- |
@@ -247,6 +248,7 @@
 | [1588-sum-of-all-odd-length-subarrays](https://github.com/mahesh9302952925/Java-dsa-0-to-Advance/tree/master/1588-sum-of-all-odd-length-subarrays) |
 | [1991-find-the-middle-index-in-array](https://github.com/mahesh9302952925/Java-dsa-0-to-Advance/tree/master/1991-find-the-middle-index-in-array) |
 | [2574-left-and-right-sum-differences](https://github.com/mahesh9302952925/Java-dsa-0-to-Advance/tree/master/2574-left-and-right-sum-differences) |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/mahesh9302952925/Java-dsa-0-to-Advance/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Matrix
 |  |
 | ------- |
