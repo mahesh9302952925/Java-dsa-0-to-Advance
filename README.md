@@ -16,6 +16,7 @@
 | [0367-valid-perfect-square](https://github.com/mahesh9302952925/Java-dsa-0-to-Advance/tree/master/0367-valid-perfect-square) |
 | [0441-arranging-coins](https://github.com/mahesh9302952925/Java-dsa-0-to-Advance/tree/master/0441-arranging-coins) |
 | [0507-perfect-number](https://github.com/mahesh9302952925/Java-dsa-0-to-Advance/tree/master/0507-perfect-number) |
+| [0628-maximum-product-of-three-numbers](https://github.com/mahesh9302952925/Java-dsa-0-to-Advance/tree/master/0628-maximum-product-of-three-numbers) |
 | [0877-stone-game](https://github.com/mahesh9302952925/Java-dsa-0-to-Advance/tree/master/0877-stone-game) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/mahesh9302952925/Java-dsa-0-to-Advance/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [1588-sum-of-all-odd-length-subarrays](https://github.com/mahesh9302952925/Java-dsa-0-to-Advance/tree/master/1588-sum-of-all-odd-length-subarrays) |
@@ -51,6 +52,7 @@
 | [0442-find-all-duplicates-in-an-array](https://github.com/mahesh9302952925/Java-dsa-0-to-Advance/tree/master/0442-find-all-duplicates-in-an-array) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/mahesh9302952925/Java-dsa-0-to-Advance/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 | [0561-array-partition](https://github.com/mahesh9302952925/Java-dsa-0-to-Advance/tree/master/0561-array-partition) |
+| [0628-maximum-product-of-three-numbers](https://github.com/mahesh9302952925/Java-dsa-0-to-Advance/tree/master/0628-maximum-product-of-three-numbers) |
 | [0724-find-pivot-index](https://github.com/mahesh9302952925/Java-dsa-0-to-Advance/tree/master/0724-find-pivot-index) |
 | [0867-transpose-matrix](https://github.com/mahesh9302952925/Java-dsa-0-to-Advance/tree/master/0867-transpose-matrix) |
 | [0877-stone-game](https://github.com/mahesh9302952925/Java-dsa-0-to-Advance/tree/master/0877-stone-game) |
@@ -105,6 +107,7 @@
 | [0414-third-maximum-number](https://github.com/mahesh9302952925/Java-dsa-0-to-Advance/tree/master/0414-third-maximum-number) |
 | [0442-find-all-duplicates-in-an-array](https://github.com/mahesh9302952925/Java-dsa-0-to-Advance/tree/master/0442-find-all-duplicates-in-an-array) |
 | [0561-array-partition](https://github.com/mahesh9302952925/Java-dsa-0-to-Advance/tree/master/0561-array-partition) |
+| [0628-maximum-product-of-three-numbers](https://github.com/mahesh9302952925/Java-dsa-0-to-Advance/tree/master/0628-maximum-product-of-three-numbers) |
 | [0905-sort-array-by-parity](https://github.com/mahesh9302952925/Java-dsa-0-to-Advance/tree/master/0905-sort-array-by-parity) |
 | [0912-sort-an-array](https://github.com/mahesh9302952925/Java-dsa-0-to-Advance/tree/master/0912-sort-an-array) |
 | [0922-sort-array-by-parity-ii](https://github.com/mahesh9302952925/Java-dsa-0-to-Advance/tree/master/0922-sort-array-by-parity-ii) |
