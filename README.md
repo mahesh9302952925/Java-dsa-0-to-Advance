@@ -19,6 +19,7 @@
 | [0628-maximum-product-of-three-numbers](https://github.com/mahesh9302952925/Java-dsa-0-to-Advance/tree/master/0628-maximum-product-of-three-numbers) |
 | [0877-stone-game](https://github.com/mahesh9302952925/Java-dsa-0-to-Advance/tree/master/0877-stone-game) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/mahesh9302952925/Java-dsa-0-to-Advance/tree/master/1295-find-numbers-with-even-number-of-digits) |
+| [1512-number-of-good-pairs](https://github.com/mahesh9302952925/Java-dsa-0-to-Advance/tree/master/1512-number-of-good-pairs) |
 | [1588-sum-of-all-odd-length-subarrays](https://github.com/mahesh9302952925/Java-dsa-0-to-Advance/tree/master/1588-sum-of-all-odd-length-subarrays) |
 | [1952-three-divisors](https://github.com/mahesh9302952925/Java-dsa-0-to-Advance/tree/master/1952-three-divisors) |
 | [2235-add-two-integers](https://github.com/mahesh9302952925/Java-dsa-0-to-Advance/tree/master/2235-add-two-integers) |
@@ -68,6 +69,7 @@
 | [1431-kids-with-the-greatest-number-of-candies](https://github.com/mahesh9302952925/Java-dsa-0-to-Advance/tree/master/1431-kids-with-the-greatest-number-of-candies) |
 | [1470-shuffle-the-array](https://github.com/mahesh9302952925/Java-dsa-0-to-Advance/tree/master/1470-shuffle-the-array) |
 | [1480-running-sum-of-1d-array](https://github.com/mahesh9302952925/Java-dsa-0-to-Advance/tree/master/1480-running-sum-of-1d-array) |
+| [1512-number-of-good-pairs](https://github.com/mahesh9302952925/Java-dsa-0-to-Advance/tree/master/1512-number-of-good-pairs) |
 | [1572-matrix-diagonal-sum](https://github.com/mahesh9302952925/Java-dsa-0-to-Advance/tree/master/1572-matrix-diagonal-sum) |
 | [1588-sum-of-all-odd-length-subarrays](https://github.com/mahesh9302952925/Java-dsa-0-to-Advance/tree/master/1588-sum-of-all-odd-length-subarrays) |
 | [1672-richest-customer-wealth](https://github.com/mahesh9302952925/Java-dsa-0-to-Advance/tree/master/1672-richest-customer-wealth) |
@@ -93,6 +95,7 @@
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/mahesh9302952925/Java-dsa-0-to-Advance/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 | [0961-n-repeated-element-in-size-2n-array](https://github.com/mahesh9302952925/Java-dsa-0-to-Advance/tree/master/0961-n-repeated-element-in-size-2n-array) |
 | [1346-check-if-n-and-its-double-exist](https://github.com/mahesh9302952925/Java-dsa-0-to-Advance/tree/master/1346-check-if-n-and-its-double-exist) |
+| [1512-number-of-good-pairs](https://github.com/mahesh9302952925/Java-dsa-0-to-Advance/tree/master/1512-number-of-good-pairs) |
 ## Sorting
 |  |
 | ------- |
@@ -287,6 +290,7 @@
 | [0229-majority-element-ii](https://github.com/mahesh9302952925/Java-dsa-0-to-Advance/tree/master/0229-majority-element-ii) |
 | [0561-array-partition](https://github.com/mahesh9302952925/Java-dsa-0-to-Advance/tree/master/0561-array-partition) |
 | [0912-sort-an-array](https://github.com/mahesh9302952925/Java-dsa-0-to-Advance/tree/master/0912-sort-an-array) |
+| [1512-number-of-good-pairs](https://github.com/mahesh9302952925/Java-dsa-0-to-Advance/tree/master/1512-number-of-good-pairs) |
 ## Greedy
 |  |
 | ------- |
